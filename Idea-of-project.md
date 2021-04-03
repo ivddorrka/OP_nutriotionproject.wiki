@@ -14,7 +14,7 @@ After that you may ask us what is the matter with *right nutrition*? Good nutrit
 * Maintain a healthy weight
 
 Using CS in this research will improve the accuracy of data generated uniquely for every user. We are so inspired that we can help people feel better even today with our web-application!
-We are going to use data about nutrition of different products and data-base of recipes. Our user will have an opportunity to find out the information about his daily need of nutrients (we will ask him to input basic information about him/her during registration), to ask for a menu on one day (based on his personal daily need) and to enter the food he/she ate during the day in order to count the nutrients in it.
+We are going to use data about nutrition of different products and data-base of recipes. Our user will have an opportunity to find out the information about his daily need of nutrients (we will ask him to input basic information about him/her during registration), to ask for a menu on one day (based on his/her personal daily need) and to enter the food he/she ate during the day in order to count the nutrients in it.
 
 ---
 
@@ -45,7 +45,7 @@ We are going to use data about nutrition of different products and data-base of 
 ---
 
 ## Usage of API's <a name="paragraph3"></a>
-We will use data-base of recipes (json files) and API in order to get the data about nutrients in each product from [[https://fdc.nal.usda.gov/]]. The interaction with API you may see in the *example.py*.
+We will use data-base of recipes (json files) and API in order to get the data about nutrients in each product from [[https://fdc.nal.usda.gov/]]. The interaction with API you may see in the *example.py*. From this API we can get information about nutrients in a wide range of food, even branded. We will use information about food which has dataType set to 'Survey (FNDDS)' as it contains average info about nutrients in 100 grams of this product. There are a lot of nutrients we can get info about, we will pay attention to the most important ones: proteins, lipids (fats), carbohydrates and energy (in next versions of program, more complicated but more accurate, we can also count minerals such as calcium or iron).
 
 
 
