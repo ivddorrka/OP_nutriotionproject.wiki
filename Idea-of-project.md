@@ -12,6 +12,7 @@ After that you may ask us what is the matter with *right nutrition*? Good nutrit
 * Support your mental well-being
 * Delay the onset of ageing
 * Maintain a healthy weight
+
 Using CS in this research will improve the accuracy of data generated uniquely for every user. We are so inspired that we can help people feel better even today with our web-application!
 We are going to use data about nutrition of different products and data-base of recipes. Our user will have an opportunity to find out the information about his daily need of nutrients (we will ask him to input basic information about him/her during registration), to ask for a menu on one day (based on his personal daily need) and to enter the food he/she ate during the day in order to count the nutrients in it.
 ## System requirements <a name="paragraph2"></a>
