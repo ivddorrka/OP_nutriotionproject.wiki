@@ -60,6 +60,6 @@ These are our branches and their owners:
 * ivddorrka - Darya Kuzmina;
 * archy - Yaroslav Moskalyk;
 * aline - Alina Muliak;
-* Andrii Zabulskyi
+* andrii - Andrii Zabulskyi
 
 After each collaborator ends his/her work he/she creates a pull request so that we'll be able to merge the completed work to the main branch 
