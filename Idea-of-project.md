@@ -53,3 +53,13 @@ We will use:
 
 ## Organization of work <a name="paragraph4"></a>
 
+As this project requires quite a lot of time and efforts our team has decided to meet of/on-line every three days to discuss what are our next steps. Each part of the project has one week to be completed. We've decided to divide work and do it on separate branches in order to merge only the result files with the main branch. We think that this kind of work will help us to work on different parts of this project without interrupting each other's work. 
+These are our branches and their owners: 
+
+glibesyk - Hlib Solodzhuk;
+ivddorrka - Darya Kuzmina;
+archy - Yaroslav Moskalyk;
+aline - Alina Muliak;
+Andrii Zabulskyi
+
+After each collaborator ends his/her work he/she creates a pull request so that we'll be able to merge the completed work to the main branch 
