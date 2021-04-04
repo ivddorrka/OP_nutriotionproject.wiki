@@ -46,7 +46,10 @@ We are going to use data about nutrition of different products and data-base of 
 ---
 
 ## Usage of API's <a name="paragraph3"></a>
-We will use data-base of recipes (json files) and API in order to get the data about nutrients in each product from [[https://fdc.nal.usda.gov/]]. The interaction with API you may see in the *example.py*. From this API we can get information about nutrients in a wide range of food, even branded. We will use information about food which has dataType set to 'Survey (FNDDS)' as it contains average info about nutrients in 100 grams of this product. There are a lot of nutrients we can get info about, we will pay attention to the most important ones: proteins, lipids (fats), carbohydrates and energy (in next versions of program, more complicated but more accurate, we can also count minerals such as calcium or iron).
+We will use:
+* data-base of recipes (json files) 
+* API in order to get the data about nutrients in each product from [[https://fdc.nal.usda.gov/]]. The interaction with API you may see in the glibesyck's branch in *examples/example_food_nutrients.py*. From this API we can get information about nutrients in a wide range of food, even branded. We will use information about food which has dataType set to 'Survey (FNDDS)' as it contains average info about nutrients in 100 grams of this product. There are a lot of nutrients we can get info about, we will pay attention to the most important ones: proteins, lipids (fats), carbohydrates and energy (in next versions of program, more complicated but more accurate, we can also count minerals such as calcium or iron).
+* API in order to get some random recipes from [[https://www.themealdb.com/api.php]]. The interaction with API you may see in the glibesyck's branch in *examples/example_recipe.py*. From this API we can get a lot of different recipes with following categories to include in search: area (for example, French), type (for example, Breakfast), main ingredient (for example, potato), name of meal (for example, Mediterranean Pasta Salad). We can also generate a random meal. In the description of each meal there is an instruction how to cook it and list of ingredients and their measure.
 
 ## Organization of work <a name="paragraph4"></a>
 
